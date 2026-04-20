@@ -1,0 +1,18 @@
+Traceback (most recent call last):
+  File "D:/Graduation Project/LPR/yolov7/train.py", line 619, in <module>
+    train(hyp, opt, device, tb_writer)
+  File "D:/Graduation Project/LPR/yolov7/train.py", line 89, in train
+    model = Model(opt.cfg or ckpt['model'].yaml, ch=3, nc=nc, anchors=hyp.get('anchors')).to(device)  # create
+  File "D:\Graduation Project\LPR\yolov7\models\yolo.py", line 520, in __init__
+    self.yaml = yaml.load(f, Loader=yaml.SafeLoader)  # model dict
+  File "E:\anaconda\envs\pytorch\lib\site-packages\yaml\__init__.py", line 79, in load
+    loader = Loader(stream)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\yaml\loader.py", line 34, in __init__
+    Reader.__init__(self, stream)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\yaml\reader.py", line 85, in __init__
+    self.determine_encoding()
+  File "E:\anaconda\envs\pytorch\lib\site-packages\yaml\reader.py", line 124, in determine_encoding
+    self.update_raw()
+  File "E:\anaconda\envs\pytorch\lib\site-packages\yaml\reader.py", line 178, in update_raw
+    data = self.stream.read(size)
+UnicodeDecodeError: 'gbk' codec can't decode byte 0xa1 in position 148: illegal multibyte sequence

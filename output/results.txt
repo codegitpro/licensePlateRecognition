@@ -1,0 +1,25 @@
+2023-06-02 14:42:37.495902 图片地址：D:/Graduation Project/DATA/TEST/test (6).jpg 车牌颜色：blue 车牌号码：皖AJ6W09 识别时间：0.554s
+2026-04-17 09:50:08.079777 图片地址：C:/Users/93170/Desktop/picture/车牌/u=2451098355,3223916536&fm=253&fmt=auto&app=138&f=JPEG.webp.jpg 车牌颜色：blue 车牌号码：沪KR9888 识别时间：0.513s
+2026-04-17 11:00:53.367007 图片地址：C:/Users/93170/Desktop/picture/车牌/u=2451098355,3223916536&fm=253&fmt=auto&app=138&f=JPEG.webp.jpg 车牌颜色：blue 车牌号码：沪KR9888 识别时间：0.670s
+2026-04-17 11:15:59.596630 图片地址：C:/Users/93170/Desktop/picture/车牌/8ad4b31c8701a18bb4d1d408b9ecc0012938fe88.png 车牌颜色：blue 车牌号码：皖豫皖6苏 识别时间：0.943s
+2026-04-17 11:18:59.583882 图片地址：C:/Users/93170/Desktop/picture/车牌/u=2451098355,3223916536&fm=253&fmt=auto&app=138&f=JPEG.webp.jpg 车牌颜色：blue 车牌号码：沪KR9888 识别时间：0.694s
+2026-04-17 14:28:24.755213 图片地址：C:/Users/93170/Desktop/picture/车牌/test/d17fae90f3ac169dfc2b3b3e385a1635.jpg 车牌颜色：green 车牌号码：浙AA13141 识别时间：0.863s
+2026-04-17 15:10:05.984535 图片地址:C:/Users/93170/Desktop/picture/车牌/4cb5df7f1ab01102.jpg 车牌颜色:green 车牌号码:粤A666666 识别时间:0.488s
+2026-04-17 15:10:15.848086 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:鄂A22822 识别时间:0.503s
+2026-04-17 15:10:20.900013 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:鄂A22822 识别时间:0.406s
+2026-04-17 15:10:28.688757 图片地址:C:/Users/93170/Desktop/picture/车牌/test/ba665c9943d34763fab48c0954da6fbf.jpeg 车牌颜色:blue 车牌号码:鄂EQ3355 识别时间:0.504s
+2026-04-17 15:20:19.604200 图片地址:C:/Users/93170/Desktop/picture/车牌/test/ba665c9943d34763fab48c0954da6fbf.jpeg 车牌颜色:blue 车牌号码:鄂EQ3355 识别时间:0.484s
+2026-04-17 16:22:07.019198 图片地址:C:/Users/93170/Desktop/picture/车牌/test/c7f325c26ad43e6c3f6d288bfc04d0b8.jpeg 车牌颜色:blue 车牌号码:鄂N68008 识别时间:0.478s
+2026-04-17 16:53:12.876703 图片地址:C:/Users/93170/Desktop/picture/车牌/8ad4b31c8701a18bb4d1d408b9ecc0012938fe88.png 车牌颜色:blue 车牌号码:苏CN6666 识别时间:0.487s
+2026-04-17 16:56:50.465454 图片地址:C:/Users/93170/Desktop/picture/车牌/u=2451098355,3223916536&fm=253&fmt=auto&app=138&f=JPEG.webp.jpg 车牌颜色:blue 车牌号码:沪KR9888 识别时间:0.813s
+2026-04-17 17:07:02.733156 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:P22822 识别时间:0.167s
+2026-04-17 17:07:02.733156 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:鄂N22822 识别时间:0.117s
+2026-04-17 17:07:02.733156 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:川A22822 识别时间:0.123s
+2026-04-17 17:07:02.733156 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:鄂A22822 识别时间:0.124s
+2026-04-17 17:07:02.733156 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 多车牌总耗时:0.894s
+2026-04-20 10:44:39.490214 图片地址:C:/Users/93170/Desktop/picture/车牌/u=2451098355,3223916536&fm=253&fmt=auto&app=138&f=JPEG.webp.jpg 车牌颜色:blue 车牌号码:沪KR9888 识别时间:0.599s
+2026-04-20 10:45:04.236600 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:P22822 识别时间:0.128s
+2026-04-20 10:45:04.236600 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:鄂N22822 识别时间:0.122s
+2026-04-20 10:45:04.236600 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:川A22822 识别时间:0.120s
+2026-04-20 10:45:04.236600 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 车牌颜色:blue 车牌号码:鄂A22822 识别时间:0.112s
+2026-04-20 10:45:04.236600 图片地址:C:/Users/93170/Desktop/picture/车牌/test/1403692b6aab7404bd3c5ea6dbd35cf5.jpeg 多车牌总耗时:0.839s

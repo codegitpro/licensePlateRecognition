@@ -1,0 +1,195 @@
+2023-04-07 12:59:57,557 INFO    StreamThr :20292 [internal.py:wandb_internal():87] W&B internal server running at pid: 20292, started at: 2023-04-07 12:59:57.557880
+2023-04-07 12:59:57,560 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status
+2023-04-07 12:59:57,561 INFO    WriterThread:20292 [datastore.py:open_for_write():85] open: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\run-1p7tng39.wandb
+2023-04-07 12:59:57,565 DEBUG   SenderThread:20292 [sender.py:send():336] send: header
+2023-04-07 12:59:57,566 DEBUG   SenderThread:20292 [sender.py:send():336] send: run
+2023-04-07 12:59:57,577 INFO    SenderThread:20292 [sender.py:_maybe_setup_resume():722] checking resume status for None/YOLOR/1p7tng39
+2023-04-07 13:00:02,605 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:03,672 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: check_version
+2023-04-07 13:00:03,675 INFO    SenderThread:20292 [dir_watcher.py:__init__():219] watching files in: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files
+2023-04-07 13:00:03,675 INFO    SenderThread:20292 [sender.py:_start_run_threads():1078] run started: 1p7tng39 with start time 1680843597.55788
+2023-04-07 13:00:03,676 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: summary_record
+2023-04-07 13:00:03,676 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:03,676 INFO    SenderThread:20292 [sender.py:_save_file():1332] saving file wandb-summary.json with policy end
+2023-04-07 13:00:03,677 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: check_version
+2023-04-07 13:00:04,681 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_created():278] file/dir created: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\wandb-summary.json
+2023-04-07 13:00:07,294 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: run_start
+2023-04-07 13:00:07,360 DEBUG   HandlerThread:20292 [system_info.py:__init__():31] System info init
+2023-04-07 13:00:07,360 DEBUG   HandlerThread:20292 [system_info.py:__init__():46] System info init done
+2023-04-07 13:00:07,360 INFO    HandlerThread:20292 [system_monitor.py:start():183] Starting system monitor
+2023-04-07 13:00:07,361 INFO    SystemMonitor:20292 [system_monitor.py:_start():147] Starting system asset monitoring threads
+2023-04-07 13:00:07,361 INFO    HandlerThread:20292 [system_monitor.py:probe():204] Collecting system info
+2023-04-07 13:00:07,365 INFO    SystemMonitor:20292 [interfaces.py:start():187] Started cpu monitoring
+2023-04-07 13:00:07,365 INFO    SystemMonitor:20292 [interfaces.py:start():187] Started disk monitoring
+2023-04-07 13:00:07,366 INFO    SystemMonitor:20292 [interfaces.py:start():187] Started gpu monitoring
+2023-04-07 13:00:07,374 INFO    SystemMonitor:20292 [interfaces.py:start():187] Started memory monitoring
+2023-04-07 13:00:07,409 INFO    SystemMonitor:20292 [interfaces.py:start():187] Started network monitoring
+2023-04-07 13:00:07,427 DEBUG   HandlerThread:20292 [system_info.py:probe():195] Probing system
+2023-04-07 13:00:07,427 DEBUG   HandlerThread:20292 [system_info.py:probe():240] Probing system done
+2023-04-07 13:00:07,427 DEBUG   HandlerThread:20292 [system_monitor.py:probe():213] {'os': 'Windows-10-10.0.19044-SP0', 'python': '3.8.16', 'heartbeatAt': '2023-04-07T05:00:07.427460', 'startedAt': '2023-04-07T04:59:57.544931', 'docker': None, 'cuda': None, 'args': (), 'state': 'running', 'program': 'D:/Graduation Project/LPR/yolov7/train.py', 'codePath': 'train.py', 'host': 'TIVEN', 'username': 'Zcarry', 'executable': 'E:\\anaconda\\envs\\pytorch\\python.exe', 'cpu_count': 4, 'cpu_count_logical': 8, 'cpu_freq': {'current': 2400.0, 'min': 0.0, 'max': 2400.0}, 'cpu_freq_per_core': [{'current': 2400.0, 'min': 0.0, 'max': 2400.0}], 'disk': {'total': 652.6220664978027, 'used': 208.83734130859375}, 'gpu': 'NVIDIA GeForce GTX 1650', 'gpu_count': 1, 'gpu_devices': [{'name': 'NVIDIA GeForce GTX 1650', 'memory_total': 4294967296}], 'memory': {'total': 15.922107696533203}}
+2023-04-07 13:00:07,427 INFO    HandlerThread:20292 [system_monitor.py:probe():214] Finished collecting system info
+2023-04-07 13:00:07,427 INFO    HandlerThread:20292 [system_monitor.py:probe():217] Publishing system info
+2023-04-07 13:00:07,427 DEBUG   HandlerThread:20292 [system_info.py:_save_pip():51] Saving list of pip packages installed into the current environment
+2023-04-07 13:00:07,428 DEBUG   HandlerThread:20292 [system_info.py:_save_pip():67] Saving pip packages done
+2023-04-07 13:00:07,429 DEBUG   HandlerThread:20292 [system_info.py:_save_conda():74] Saving list of conda packages installed into the current environment
+2023-04-07 13:00:07,714 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_created():278] file/dir created: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\requirements.txt
+2023-04-07 13:00:07,715 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_created():278] file/dir created: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\conda-environment.yaml
+2023-04-07 13:00:15,955 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_modified():295] file/dir modified: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\conda-environment.yaml
+2023-04-07 13:00:16,085 DEBUG   HandlerThread:20292 [system_info.py:_save_conda():86] Saving conda packages done
+2023-04-07 13:00:16,088 INFO    HandlerThread:20292 [system_monitor.py:probe():219] Finished publishing system info
+2023-04-07 13:00:16,124 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:16,124 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:16,124 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:16,125 DEBUG   SenderThread:20292 [sender.py:send():336] send: files
+2023-04-07 13:00:16,125 INFO    SenderThread:20292 [sender.py:_save_file():1332] saving file wandb-metadata.json with policy now
+2023-04-07 13:00:16,140 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: stop_status
+2023-04-07 13:00:16,140 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: stop_status
+2023-04-07 13:00:16,971 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_modified():295] file/dir modified: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\conda-environment.yaml
+2023-04-07 13:00:16,972 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_created():278] file/dir created: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\wandb-metadata.json
+2023-04-07 13:00:17,497 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: poll_exit
+2023-04-07 13:00:19,362 DEBUG   SenderThread:20292 [sender.py:send():336] send: telemetry
+2023-04-07 13:00:19,362 DEBUG   SenderThread:20292 [sender.py:send():336] send: telemetry
+2023-04-07 13:00:19,362 DEBUG   SenderThread:20292 [sender.py:send():336] send: config
+2023-04-07 13:00:19,363 DEBUG   SenderThread:20292 [sender.py:send():336] send: config
+2023-04-07 13:00:19,365 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:19,368 DEBUG   SenderThread:20292 [sender.py:send():336] send: exit
+2023-04-07 13:00:19,368 INFO    SenderThread:20292 [sender.py:send_exit():559] handling exit code: 1
+2023-04-07 13:00:19,368 INFO    SenderThread:20292 [sender.py:send_exit():561] handling runtime: 9
+2023-04-07 13:00:19,369 INFO    SenderThread:20292 [sender.py:_save_file():1332] saving file wandb-summary.json with policy end
+2023-04-07 13:00:19,370 INFO    SenderThread:20292 [sender.py:send_exit():567] send defer
+2023-04-07 13:00:19,370 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: poll_exit
+2023-04-07 13:00:19,375 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,375 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 0
+2023-04-07 13:00:19,376 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,376 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 0
+2023-04-07 13:00:19,376 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 1
+2023-04-07 13:00:19,376 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,376 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 1
+2023-04-07 13:00:19,377 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,377 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 1
+2023-04-07 13:00:19,378 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 2
+2023-04-07 13:00:19,379 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,379 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 2
+2023-04-07 13:00:19,379 INFO    HandlerThread:20292 [system_monitor.py:finish():193] Stopping system monitor
+2023-04-07 13:00:19,387 DEBUG   SystemMonitor:20292 [system_monitor.py:_start():161] Starting system metrics aggregation loop
+2023-04-07 13:00:19,388 DEBUG   SystemMonitor:20292 [system_monitor.py:_start():168] Finished system metrics aggregation loop
+2023-04-07 13:00:19,388 DEBUG   SystemMonitor:20292 [system_monitor.py:_start():172] Publishing last batch of metrics
+2023-04-07 13:00:19,417 INFO    HandlerThread:20292 [interfaces.py:finish():199] Joined cpu monitor
+2023-04-07 13:00:19,419 INFO    HandlerThread:20292 [interfaces.py:finish():199] Joined disk monitor
+2023-04-07 13:00:19,480 INFO    HandlerThread:20292 [interfaces.py:finish():199] Joined gpu monitor
+2023-04-07 13:00:19,480 INFO    HandlerThread:20292 [interfaces.py:finish():199] Joined memory monitor
+2023-04-07 13:00:19,481 INFO    HandlerThread:20292 [interfaces.py:finish():199] Joined network monitor
+2023-04-07 13:00:19,482 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,482 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 2
+2023-04-07 13:00:19,482 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 3
+2023-04-07 13:00:19,482 DEBUG   SenderThread:20292 [sender.py:send():336] send: stats
+2023-04-07 13:00:19,482 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,483 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 3
+2023-04-07 13:00:19,483 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,483 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 3
+2023-04-07 13:00:19,483 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 4
+2023-04-07 13:00:19,484 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,484 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 4
+2023-04-07 13:00:19,484 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,484 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 4
+2023-04-07 13:00:19,485 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 5
+2023-04-07 13:00:19,485 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,485 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 5
+2023-04-07 13:00:19,486 DEBUG   SenderThread:20292 [sender.py:send():336] send: summary
+2023-04-07 13:00:19,487 INFO    SenderThread:20292 [sender.py:_save_file():1332] saving file wandb-summary.json with policy end
+2023-04-07 13:00:19,487 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,487 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 5
+2023-04-07 13:00:19,488 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 6
+2023-04-07 13:00:19,488 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:19,488 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 6
+2023-04-07 13:00:19,488 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:19,489 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 6
+2023-04-07 13:00:19,497 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:20,036 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_modified():295] file/dir modified: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\wandb-summary.json
+2023-04-07 13:00:20,036 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_created():278] file/dir created: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\output.log
+2023-04-07 13:00:20,793 INFO    wandb-upload_0:20292 [upload_job.py:push():138] Uploaded file C:\Users\TIVEN\AppData\Local\Temp\tmp01upd8xfwandb\mmki40i8-wandb-metadata.json
+2023-04-07 13:00:22,056 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_modified():295] file/dir modified: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\output.log
+2023-04-07 13:00:22,536 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:27,581 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:32,624 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:32,683 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 7
+2023-04-07 13:00:32,684 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:32,684 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 7
+2023-04-07 13:00:32,685 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:32,686 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:32,686 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 7
+2023-04-07 13:00:33,142 INFO    Thread-13 :20292 [dir_watcher.py:_on_file_modified():295] file/dir modified: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\config.yaml
+2023-04-07 13:00:33,442 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 8
+2023-04-07 13:00:33,442 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:33,442 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 8
+2023-04-07 13:00:33,443 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:33,443 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 8
+2023-04-07 13:00:33,443 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 9
+2023-04-07 13:00:33,444 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:33,444 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 9
+2023-04-07 13:00:33,444 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:33,444 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 9
+2023-04-07 13:00:33,444 INFO    SenderThread:20292 [dir_watcher.py:finish():365] shutting down directory watcher
+2023-04-07 13:00:34,157 INFO    SenderThread:20292 [dir_watcher.py:_on_file_modified():295] file/dir modified: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\output.log
+2023-04-07 13:00:34,158 INFO    SenderThread:20292 [dir_watcher.py:finish():395] scan: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files
+2023-04-07 13:00:34,159 INFO    SenderThread:20292 [dir_watcher.py:finish():409] scan save: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\conda-environment.yaml conda-environment.yaml
+2023-04-07 13:00:34,159 INFO    SenderThread:20292 [dir_watcher.py:finish():409] scan save: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\config.yaml config.yaml
+2023-04-07 13:00:34,161 INFO    SenderThread:20292 [dir_watcher.py:finish():409] scan save: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\output.log output.log
+2023-04-07 13:00:34,163 INFO    SenderThread:20292 [dir_watcher.py:finish():409] scan save: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\requirements.txt requirements.txt
+2023-04-07 13:00:34,165 INFO    SenderThread:20292 [dir_watcher.py:finish():409] scan save: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\wandb-metadata.json wandb-metadata.json
+2023-04-07 13:00:34,165 INFO    SenderThread:20292 [dir_watcher.py:finish():409] scan save: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\wandb-summary.json wandb-summary.json
+2023-04-07 13:00:34,171 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 10
+2023-04-07 13:00:34,171 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:34,172 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 10
+2023-04-07 13:00:34,174 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:34,174 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 10
+2023-04-07 13:00:34,174 INFO    SenderThread:20292 [file_pusher.py:finish():164] shutting down file pusher
+2023-04-07 13:00:35,776 INFO    wandb-upload_3:20292 [upload_job.py:push():138] Uploaded file D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\requirements.txt
+2023-04-07 13:00:36,721 INFO    wandb-upload_4:20292 [upload_job.py:push():138] Uploaded file D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\wandb-summary.json
+2023-04-07 13:00:37,254 INFO    wandb-upload_0:20292 [upload_job.py:push():138] Uploaded file D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\conda-environment.yaml
+2023-04-07 13:00:37,658 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:38,202 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:41,194 INFO    wandb-upload_2:20292 [upload_job.py:push():138] Uploaded file D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\output.log
+2023-04-07 13:00:42,165 INFO    wandb-upload_1:20292 [upload_job.py:push():138] Uploaded file D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\files\config.yaml
+2023-04-07 13:00:42,379 INFO    Thread-12 :20292 [sender.py:transition_state():587] send defer: 11
+2023-04-07 13:00:42,380 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:42,380 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 11
+2023-04-07 13:00:42,380 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:42,380 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 11
+2023-04-07 13:00:42,380 INFO    SenderThread:20292 [file_pusher.py:join():169] waiting for file pusher
+2023-04-07 13:00:42,380 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 12
+2023-04-07 13:00:42,380 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:42,380 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 12
+2023-04-07 13:00:42,381 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:42,381 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 12
+2023-04-07 13:00:42,708 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:44,188 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 13
+2023-04-07 13:00:44,188 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:44,188 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 13
+2023-04-07 13:00:44,188 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:44,188 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:44,189 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 13
+2023-04-07 13:00:44,189 INFO    SenderThread:20292 [sender.py:transition_state():587] send defer: 14
+2023-04-07 13:00:44,189 DEBUG   SenderThread:20292 [sender.py:send():336] send: final
+2023-04-07 13:00:44,189 DEBUG   SenderThread:20292 [sender.py:send():336] send: footer
+2023-04-07 13:00:44,189 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: defer
+2023-04-07 13:00:44,189 INFO    HandlerThread:20292 [handler.py:handle_request_defer():170] handle defer: 14
+2023-04-07 13:00:44,190 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: defer
+2023-04-07 13:00:44,190 INFO    SenderThread:20292 [sender.py:send_request_defer():583] handle sender defer: 14
+2023-04-07 13:00:44,190 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: poll_exit
+2023-04-07 13:00:44,191 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: server_info
+2023-04-07 13:00:44,191 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: get_summary
+2023-04-07 13:00:44,191 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: sampled_history
+2023-04-07 13:00:44,191 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: poll_exit
+2023-04-07 13:00:44,191 DEBUG   SenderThread:20292 [sender.py:send_request():363] send_request: server_info
+2023-04-07 13:00:49,243 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: keepalive
+2023-04-07 13:00:53,621 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: status_report
+2023-04-07 13:00:53,622 INFO    MainThread:20292 [wandb_run.py:_footer_history_summary_info():3422] rendering history
+2023-04-07 13:00:53,622 INFO    MainThread:20292 [wandb_run.py:_footer_history_summary_info():3454] rendering summary
+2023-04-07 13:00:53,622 INFO    MainThread:20292 [wandb_run.py:_footer_sync_info():3380] logging synced files
+2023-04-07 13:00:53,622 DEBUG   HandlerThread:20292 [handler.py:handle_request():144] handle_request: shutdown
+2023-04-07 13:00:53,622 INFO    HandlerThread:20292 [handler.py:finish():842] shutting down handler
+2023-04-07 13:00:54,633 INFO    SenderThread:20292 [sender.py:finish():1504] shutting down sender
+2023-04-07 13:00:54,633 INFO    WriterThread:20292 [datastore.py:close():298] close: D:\Graduation Project\LPR\yolov7\wandb\run-20230407_125957-1p7tng39\run-1p7tng39.wandb
+2023-04-07 13:00:54,633 INFO    SenderThread:20292 [file_pusher.py:finish():164] shutting down file pusher
+2023-04-07 13:00:54,633 INFO    SenderThread:20292 [file_pusher.py:join():169] waiting for file pusher

@@ -1,0 +1,87 @@
+2023-04-07 13:15:43,090 INFO    MainThread:1488 [wandb_setup.py:_flush():76] Configure stats pid to 1488
+2023-04-07 13:15:43,090 INFO    MainThread:1488 [wandb_setup.py:_flush():76] Loading settings from C:\Users\TIVEN\.config\wandb\settings
+2023-04-07 13:15:43,090 INFO    MainThread:1488 [wandb_setup.py:_flush():76] Loading settings from D:\Graduation Project\LPR\yolov7\wandb\settings
+2023-04-07 13:15:43,090 INFO    MainThread:1488 [wandb_setup.py:_flush():76] Loading settings from environment variables: {}
+2023-04-07 13:15:43,090 INFO    MainThread:1488 [wandb_setup.py:_flush():76] Applying setup settings: {'_disable_service': False}
+2023-04-07 13:15:43,090 INFO    MainThread:1488 [wandb_setup.py:_flush():76] Inferring run settings from compute environment: {'program_relpath': 'train.py', 'program': 'D:/Graduation Project/LPR/yolov7/train.py'}
+2023-04-07 13:15:43,091 INFO    MainThread:1488 [wandb_init.py:_log_setup():506] Logging user logs to D:\Graduation Project\LPR\yolov7\wandb\run-20230407_131543-9yfpnktm\logs\debug.log
+2023-04-07 13:15:43,091 INFO    MainThread:1488 [wandb_init.py:_log_setup():507] Logging internal logs to D:\Graduation Project\LPR\yolov7\wandb\run-20230407_131543-9yfpnktm\logs\debug-internal.log
+2023-04-07 13:15:43,091 INFO    MainThread:1488 [wandb_init.py:init():546] calling init triggers
+2023-04-07 13:15:43,091 INFO    MainThread:1488 [wandb_init.py:init():552] wandb.init called with sweep_config: {}
+config: {'weights': 'yolov7.pt', 'cfg': 'cfg/deploy/yolov7.yaml', 'data': 'data/ccpd.yaml', 'hyp': {'lr0': 0.01, 'lrf': 0.1, 'momentum': 0.937, 'weight_decay': 0.0005, 'warmup_epochs': 3.0, 'warmup_momentum': 0.8, 'warmup_bias_lr': 0.1, 'box': 0.05, 'cls': 0.3, 'cls_pw': 1.0, 'obj': 0.7, 'obj_pw': 1.0, 'iou_t': 0.2, 'anchor_t': 4.0, 'fl_gamma': 0.0, 'hsv_h': 0.015, 'hsv_s': 0.7, 'hsv_v': 0.4, 'degrees': 0.0, 'translate': 0.2, 'scale': 0.9, 'shear': 0.0, 'perspective': 0.0, 'flipud': 0.0, 'fliplr': 0.5, 'mosaic': 1.0, 'mixup': 0.15, 'copy_paste': 0.0, 'paste_in': 0.15, 'loss_ota': 1}, 'epochs': 100, 'batch_size': 1, 'img_size': [640, 640], 'rect': False, 'resume': False, 'nosave': False, 'notest': False, 'noautoanchor': False, 'evolve': False, 'bucket': '', 'cache_images': False, 'image_weights': False, 'device': '', 'multi_scale': False, 'single_cls': False, 'adam': False, 'sync_bn': False, 'local_rank': -1, 'workers': 0, 'project': 'runs/train', 'entity': None, 'name': 'exp', 'exist_ok': False, 'quad': False, 'linear_lr': False, 'label_smoothing': 0.0, 'upload_dataset': False, 'bbox_interval': -1, 'save_period': -1, 'artifact_alias': 'latest', 'freeze': [0], 'v5_metric': False, 'world_size': 1, 'global_rank': -1, 'save_dir': 'runs\\train\\exp9', 'total_batch_size': 1}
+2023-04-07 13:15:43,091 INFO    MainThread:1488 [wandb_init.py:init():602] starting backend
+2023-04-07 13:15:43,091 INFO    MainThread:1488 [wandb_init.py:init():606] setting up manager
+2023-04-07 13:15:43,094 INFO    MainThread:1488 [backend.py:_multiprocessing_setup():106] multiprocessing start_methods=spawn, using: spawn
+2023-04-07 13:15:43,097 INFO    MainThread:1488 [wandb_init.py:init():613] backend started and connected
+2023-04-07 13:15:43,100 INFO    MainThread:1488 [wandb_init.py:init():701] updated telemetry
+2023-04-07 13:15:43,101 INFO    MainThread:1488 [wandb_init.py:init():741] communicating run to backend with 60.0 second timeout
+2023-04-07 13:15:49,309 INFO    MainThread:1488 [wandb_run.py:_on_init():2133] communicating current version
+2023-04-07 13:15:51,463 INFO    MainThread:1488 [wandb_run.py:_on_init():2142] got version response upgrade_message: "wandb version 0.14.1 is available!  To upgrade, please run:\n $ pip install wandb --upgrade"
+
+2023-04-07 13:15:51,463 INFO    MainThread:1488 [wandb_init.py:init():789] starting run threads in backend
+2023-04-07 13:15:56,179 INFO    MainThread:1488 [wandb_run.py:_console_start():2114] atexit reg
+2023-04-07 13:15:56,179 INFO    MainThread:1488 [wandb_run.py:_redirect():1969] redirect: SettingsConsole.WRAP_RAW
+2023-04-07 13:15:56,179 INFO    MainThread:1488 [wandb_run.py:_redirect():2034] Wrapping output streams.
+2023-04-07 13:15:56,179 INFO    MainThread:1488 [wandb_run.py:_redirect():2059] Redirects installed.
+2023-04-07 13:15:56,180 INFO    MainThread:1488 [wandb_init.py:init():831] run started, returning control to user process
+2023-04-07 13:15:56,180 INFO    MainThread:1488 [wandb_config.py:__setitem__():152] config set opt = {'weights': 'yolov7.pt', 'cfg': 'cfg/deploy/yolov7.yaml', 'data': 'data/ccpd.yaml', 'hyp': {'lr0': 0.01, 'lrf': 0.1, 'momentum': 0.937, 'weight_decay': 0.0005, 'warmup_epochs': 3.0, 'warmup_momentum': 0.8, 'warmup_bias_lr': 0.1, 'box': 0.05, 'cls': 0.3, 'cls_pw': 1.0, 'obj': 0.7, 'obj_pw': 1.0, 'iou_t': 0.2, 'anchor_t': 4.0, 'fl_gamma': 0.0, 'hsv_h': 0.015, 'hsv_s': 0.7, 'hsv_v': 0.4, 'degrees': 0.0, 'translate': 0.2, 'scale': 0.9, 'shear': 0.0, 'perspective': 0.0, 'flipud': 0.0, 'fliplr': 0.5, 'mosaic': 1.0, 'mixup': 0.15, 'copy_paste': 0.0, 'paste_in': 0.15, 'loss_ota': 1}, 'epochs': 100, 'batch_size': 1, 'img_size': [640, 640], 'rect': False, 'resume': False, 'nosave': False, 'notest': False, 'noautoanchor': False, 'evolve': False, 'bucket': '', 'cache_images': False, 'image_weights': False, 'device': '', 'multi_scale': False, 'single_cls': False, 'adam': False, 'sync_bn': False, 'local_rank': -1, 'workers': 0, 'project': 'runs/train', 'entity': None, 'name': 'exp', 'exist_ok': False, 'quad': False, 'linear_lr': False, 'label_smoothing': 0.0, 'upload_dataset': False, 'bbox_interval': -1, 'save_period': -1, 'artifact_alias': 'latest', 'freeze': [0], 'v5_metric': False, 'world_size': 1, 'global_rank': -1, 'save_dir': 'runs\\train\\exp9', 'total_batch_size': 1} - <bound method Run._config_callback of <wandb.sdk.wandb_run.Run object at 0x00000181E3F4AB80>>
+2023-04-07 13:15:56,180 INFO    MainThread:1488 [wandb_run.py:_config_callback():1251] config_cb opt {'weights': 'yolov7.pt', 'cfg': 'cfg/deploy/yolov7.yaml', 'data': 'data/ccpd.yaml', 'hyp': {'lr0': 0.01, 'lrf': 0.1, 'momentum': 0.937, 'weight_decay': 0.0005, 'warmup_epochs': 3.0, 'warmup_momentum': 0.8, 'warmup_bias_lr': 0.1, 'box': 0.05, 'cls': 0.3, 'cls_pw': 1.0, 'obj': 0.7, 'obj_pw': 1.0, 'iou_t': 0.2, 'anchor_t': 4.0, 'fl_gamma': 0.0, 'hsv_h': 0.015, 'hsv_s': 0.7, 'hsv_v': 0.4, 'degrees': 0.0, 'translate': 0.2, 'scale': 0.9, 'shear': 0.0, 'perspective': 0.0, 'flipud': 0.0, 'fliplr': 0.5, 'mosaic': 1.0, 'mixup': 0.15, 'copy_paste': 0.0, 'paste_in': 0.15, 'loss_ota': 1}, 'epochs': 100, 'batch_size': 1, 'img_size': [640, 640], 'rect': False, 'resume': False, 'nosave': False, 'notest': False, 'noautoanchor': False, 'evolve': False, 'bucket': '', 'cache_images': False, 'image_weights': False, 'device': '', 'multi_scale': False, 'single_cls': False, 'adam': False, 'sync_bn': False, 'local_rank': -1, 'workers': 0, 'project': 'runs/train', 'entity': None, 'name': 'exp', 'exist_ok': False, 'quad': False, 'linear_lr': False, 'label_smoothing': 0.0, 'upload_dataset': False, 'bbox_interval': -1, 'save_period': -1, 'artifact_alias': 'latest', 'freeze': [0], 'v5_metric': False, 'world_size': 1, 'global_rank': -1, 'save_dir': 'runs\\train\\exp9', 'total_batch_size': 1} None
+2023-04-07 13:15:56,181 INFO    MainThread:1488 [wandb_config.py:__setitem__():152] config set data_dict = {'train': 'D:/Graduation Project/DATA/YOLOV7DATA/SmallData/train.txt', 'val': 'D:/Graduation Project/DATA/YOLOV7DATA/SmallData/val.txt', 'test': 'D:/Graduation Project/DATA/YOLOV7DATA/SmallData/test.txt', 'nc': 1, 'names': ['license plate']} - <bound method Run._config_callback of <wandb.sdk.wandb_run.Run object at 0x00000181E3F4AB80>>
+2023-04-07 13:15:56,181 INFO    MainThread:1488 [wandb_run.py:_config_callback():1251] config_cb data_dict {'train': 'D:/Graduation Project/DATA/YOLOV7DATA/SmallData/train.txt', 'val': 'D:/Graduation Project/DATA/YOLOV7DATA/SmallData/val.txt', 'test': 'D:/Graduation Project/DATA/YOLOV7DATA/SmallData/test.txt', 'nc': 1, 'names': ['license plate']} None
+2023-04-07 13:19:16,030 INFO    MainThread:1488 [retry.py:__call__():172] Retry attempt failed:
+Traceback (most recent call last):
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\connectionpool.py", line 700, in urlopen
+    self._prepare_proxy(conn)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\connectionpool.py", line 996, in _prepare_proxy
+    conn.connect()
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\connection.py", line 364, in connect
+    self.sock = conn = self._connect_tls_proxy(hostname, conn)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\connection.py", line 499, in _connect_tls_proxy
+    socket = ssl_wrap_socket(
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\util\ssl_.py", line 453, in ssl_wrap_socket
+    ssl_sock = _ssl_wrap_socket_impl(sock, context, tls_in_tls)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\util\ssl_.py", line 495, in _ssl_wrap_socket_impl
+    return ssl_context.wrap_socket(sock)
+  File "E:\anaconda\envs\pytorch\lib\ssl.py", line 500, in wrap_socket
+    return self.sslsocket_class._create(
+  File "E:\anaconda\envs\pytorch\lib\ssl.py", line 1040, in _create
+    self.do_handshake()
+  File "E:\anaconda\envs\pytorch\lib\ssl.py", line 1309, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLZeroReturnError: TLS/SSL connection has been closed (EOF) (_ssl.c:1131)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\pytorch\lib\site-packages\requests\adapters.py", line 489, in send
+    resp = conn.urlopen(
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\connectionpool.py", line 787, in urlopen
+    retries = retries.increment(
+  File "E:\anaconda\envs\pytorch\lib\site-packages\urllib3\util\retry.py", line 592, in increment
+    raise MaxRetryError(_pool, url, error or ResponseError(cause))
+urllib3.exceptions.MaxRetryError: HTTPSConnectionPool(host='api.wandb.ai', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLZeroReturnError(6, 'TLS/SSL connection has been closed (EOF) (_ssl.c:1131)')))
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "E:\anaconda\envs\pytorch\lib\site-packages\wandb\sdk\lib\retry.py", line 131, in __call__
+    result = self._call_fn(*args, **kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\wandb\sdk\internal\internal_api.py", line 243, in execute
+    return self.client.execute(*args, **kwargs)  # type: ignore
+  File "E:\anaconda\envs\pytorch\lib\site-packages\wandb\vendor\gql-0.2.0\wandb_gql\client.py", line 52, in execute
+    result = self._get_result(document, *args, **kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\wandb\vendor\gql-0.2.0\wandb_gql\client.py", line 60, in _get_result
+    return self.transport.execute(document, *args, **kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\wandb\vendor\gql-0.2.0\wandb_gql\transport\requests.py", line 38, in execute
+    request = requests.post(self.url, **post_args)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\requests\api.py", line 115, in post
+    return request("post", url, data=data, json=json, **kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\requests\api.py", line 59, in request
+    return session.request(method=method, url=url, **kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\requests\sessions.py", line 587, in request
+    resp = self.send(prep, **send_kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\requests\sessions.py", line 701, in send
+    r = adapter.send(request, **kwargs)
+  File "E:\anaconda\envs\pytorch\lib\site-packages\requests\adapters.py", line 563, in send
+    raise SSLError(e, request=request)
+requests.exceptions.SSLError: HTTPSConnectionPool(host='api.wandb.ai', port=443): Max retries exceeded with url: /graphql (Caused by SSLError(SSLZeroReturnError(6, 'TLS/SSL connection has been closed (EOF) (_ssl.c:1131)')))
